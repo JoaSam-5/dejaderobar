@@ -1,0 +1,64 @@
+{
+  "users": [
+    {
+      "username": "joaquin",
+      "password": "joaquin123",
+      "name": "Joaquín",
+      "phone": "+543855720899",
+      "role": "Cliente"
+    },
+    {
+      "username": "contador",
+      "password": "admin123",
+      "name": "Contador Validador",
+      "phone": "+543816490060",
+      "role": "Contador"
+    }
+  ],
+  "requests": [
+    {
+      "id": "req_E4RB640AK",
+      "clientName": "Joaquín",
+      "clientPhone": "+543855720899",
+      "amount": 25000,
+      "description": "Insumos de oficina y repuestos de servidor",
+      "status": "Aprobada",
+      "createdAt": "2026-05-18T18:51:09.127Z",
+      "resolvedAt": "2026-05-18T18:54:35.381Z",
+      "resolvedBy": "Contador Validador"
+    },
+    {
+      "id": "req_T0VYTLPZS",
+      "clientName": "Joaquín",
+      "clientPhone": "+543855720899",
+      "amount": 30000,
+      "description": "para la coca",
+      "status": "Pendiente",
+      "createdAt": "2026-05-18T18:59:24.830Z",
+      "resolvedAt": null,
+      "resolvedBy": null
+    },
+    {
+      "id": "req_O7DIIOGAT",
+      "clientName": "Joaquín",
+      "clientPhone": "+543855720899",
+      "amount": 32000,
+      "description": "Repuestos de mantenimiento para aire acondicionado",
+      "status": "Aprobada",
+      "createdAt": "2026-05-18T19:30:24.825Z",
+      "resolvedAt": "2026-05-18T19:35:13.658Z",
+      "resolvedBy": "Contador Validador"
+    },
+    {
+      "id": "req_BJI56WLTH",
+      "clientName": "Joaquín",
+      "clientPhone": "+543855720899",
+      "amount": 45000,
+      "description": "Kit de perifericos gamer y luces LED",
+      "status": "Aprobada",
+      "createdAt": "2026-05-18T19:49:18.707Z",
+      "resolvedAt": "2026-05-18T19:54:40.005Z",
+      "resolvedBy": "Contador Validador"
+    }
+  ]
+}

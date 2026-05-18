@@ -1,0 +1,25 @@
+{
+  "name": "deja-de-robarme",
+  "version": "1.0.0",
+  "description": "App web para validación de órdenes de compra",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "build": "vite build",
+    "dev:backend": "node server.js",
+    "dev:frontend": "vite"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "vite": "^5.2.11",
+    "@vitejs/plugin-react": "^4.3.0"
+  },
+  "author": "Antigravity",
+  "license": "ISC"
+}
